@@ -1,7 +1,7 @@
 Automated OMR Evaluation & Scoring System
 👤 About Me
 
-Hi! I am Rajkumar, from JRI Gandhigram Rural Institution, Tindakar.
+Hi! I am Rajkumar, from GRI Gandhigram Rural Institution, Dindigul
 I am currently pursuing 3rd year B.Sc. Computer Science and Applications (Final Year).
 
 This project, Automated OMR Evaluation & Scoring System, is my solo work under the team name Black Nero. Although it’s not yet fully completed, I’ve given my best effort as a solo competitor. I am satisfied with the progress so far and I look forward to improving and enhancing this system further.
